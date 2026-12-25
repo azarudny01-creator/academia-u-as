@@ -12,7 +12,7 @@ export type Course = {
 export const courses: Course[] = [
   {
     slug: "manicura-desde-cero",
-    title: "Manicura desde cero",
+    title: "Manicura desde 0",
     price: "590 €",
     duration: "3 días",
     shortDescription: "Para principiantes absolutas y para quienes ya han hecho varios cursos pero no saben cómo seguir.",

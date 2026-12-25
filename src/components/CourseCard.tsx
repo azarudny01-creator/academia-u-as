@@ -6,7 +6,7 @@ import Image from 'next/image';
 import { Course } from '@/data/courses';
 
 const courseImages: Record<string, string> = {
-  "manicura-desde-cero": "/images/Manicura desde cero.jpg",
+  "manicura-desde-cero": "/images/Manicura desde 0.jpg",
   "pedicura-profesional": "/images/Pedicura profesional.jpg",
   "perfeccionamiento": "/images/Curso de Perfeccionamiento.jpg",
   "fino-y-resistente": "/images/Fino y Resistente — Fortalecimiento con gel.jpg",
