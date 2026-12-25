@@ -17,12 +17,12 @@ export default function Home() {
         <div className="relative container-narrow">
           <div className="flex flex-col lg:flex-row items-center gap-12">
             {/* Фото девушки (Слева) */}
-            <div className="w-full lg:w-1/3 animate-fade-in animate-slide-up">
-              <img src="/images/anastasia-nobg.png" alt="Anastasia" />
+            <div className="w-full lg:w-1/3 animate-fade-in animate-slide-up -ml-8 lg:ml-0">
+              <img src="/images/anastasia-nobg.png" alt="Anastasia" className="relative z-10" />
             </div>
 
             {/* Речевой пузырь (Справа) */}
-            <div className="w-full lg:w-2/3 animate-fade-in animate-slide-up delay-1">
+            <div className="w-full lg:w-2/3 animate-fade-in animate-slide-up delay-1 -mt-16 lg:mt-0 relative z-20">
               <div className="relative bg-white/80 p-8 md:p-10 rounded-3xl border border-primary/20 shadow-lg speech-bubble">
                 <p className="text-body-lg text-foreground font-medium mb-6 text-balance leading-relaxed">
                   "Hola, soy Anastasiia. Profesora de manicura y pedicura con más de 5 años de experiencia. Desde hace más de un año formo a chicas con mi propia metodología exclusiva."
