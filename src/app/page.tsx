@@ -22,10 +22,10 @@ export default function Home() {
             </div>
 
             {/* Речевой пузырь (Справа) */}
-            <div className="w-[55%] lg:w-2/3 animate-fade-in animate-slide-up delay-1 relative z-20">
-              <div className="relative bg-white/80 p-4 md:p-10 rounded-3xl border border-primary/20 shadow-lg speech-bubble-mobile">
+            <div className="w-[55%] lg:w-1/2 animate-fade-in animate-slide-up delay-1 relative z-20">
+              <div className="relative bg-white/80 p-4 md:p-8 rounded-3xl border border-primary/20 shadow-lg speech-bubble-mobile lg:max-w-md">
                 <div className="absolute -left-2 top-1/2 -mt-3 w-4 h-4 bg-white/80 border-l border-b border-primary/20 transform rotate-45 lg:hidden" />
-                <p className="text-[10px] sm:text-body-md md:text-body-lg text-foreground font-medium mb-4 md:mb-6 text-balance leading-relaxed">
+                <p className="text-[10px] sm:text-body-md md:text-xl lg:text-2xl text-foreground font-medium mb-4 md:mb-6 text-balance leading-relaxed">
                   "Hola, soy Anastasiia. Profesora de manicura y pedicura con más de 5 años de experiencia. Desde hace más de un año formo a chicas con mi propia metodología exclusiva."
                 </p>
 
