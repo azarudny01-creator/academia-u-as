@@ -9,8 +9,8 @@ const courseImages: Record<string, string> = {
   "pedicura-profesional": "/images/pedicura.png",
   "perfeccionamiento": "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=1200&h=600&fit=crop",
   "fino-y-resistente": "/images/fino.png",
-  "extensiones-propias-manos": "/images/100.jpg",
-  "extensiones-modelo": "/images/100.jpg",
+  "extensiones-propias-manos": "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=1200&h=600&fit=crop",
+  "extensiones-modelo": "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=1200&h=600&fit=crop",
 };
 
 interface PageProps {
