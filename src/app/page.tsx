@@ -18,7 +18,7 @@ export default function Home() {
           <div className="flex flex-col lg:flex-row items-center gap-12">
             {/* Фото девушки (Слева) */}
             <div className="w-full lg:w-1/3 animate-fade-in animate-slide-up">
-              <img src="/images/anastasia-nobg.png" alt="Anastasia" className="rounded-3xl shadow-xl w-full h-auto" />
+              <img src="/images/anastasia-nobg.png" alt="Anastasia" />
             </div>
 
             {/* Речевой пузырь (Справа) */}
