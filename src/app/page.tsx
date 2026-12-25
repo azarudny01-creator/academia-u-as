@@ -84,8 +84,7 @@ export default function Home() {
               Cursos diseñados<br />para tu excelencia
             </h2>
             <p className="text-body-lg text-muted-foreground/70 max-w-2xl mx-auto animate-fade-in animate-slide-up delay-1 text-balance">
-              Elige el curso que mejor se adapta a tus necesidades. Todos son individuales
-              (solo tú y la profesora), tú eliges las fechas y practicas con modelos reales.
+              Elige el curso que mejor se adapta a tus necesidades. Todos son individuales (solo tú y la profesora).
             </p>
           </header>
 
