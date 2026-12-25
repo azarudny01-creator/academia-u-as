@@ -1,17 +1,8 @@
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { courses, Course } from '@/data/courses';
+import { courseImages } from '@/data/courseImages';
 import { WhatsAppButton } from '@/components/WhatsAppButton';
-import Image from 'next/image';
-
-const courseImages: Record<string, string> = {
-  "manicura-desde-cero": "/images/logo.png",
-  "pedicura-profesional": "/images/pedicura.png",
-  "perfeccionamiento": "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=1200&h=600&fit=crop",
-  "fino-y-resistente": "/images/fino.png",
-  "extensiones-propias-manos": "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=1200&h=600&fit=crop",
-  "extensiones-modelo": "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=1200&h=600&fit=crop",
-};
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -66,6 +57,7 @@ export default async function CoursePage({ params }: PageProps) {
           className="object-cover"
           sizes="100vw"
         />
+        <div className="absolute inset-0 bg-black/40" />
         <div className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/30 to-transparent" />
         <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8 lg:p-10">
           <div className="container-narrow">
