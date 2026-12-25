@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { courses, Course } from '@/data/courses';
 import { courseImages } from '@/data/courseImages';
 import { WhatsAppButton } from '@/components/WhatsAppButton';
+import Image from 'next/image';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
