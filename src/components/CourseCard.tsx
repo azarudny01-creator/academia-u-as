@@ -23,7 +23,7 @@ export const CourseCard = ({ course, index = 0 }: CourseCardProps) => {
   const imageSrc = courseImages[course.slug] || "/images/logo.png";
 
   return (
-    <div className="card-premium overflow-hidden group">
+    <div className="card-premium overflow-hidden group flex flex-col">
       <div className="relative h-56 md:h-60 w-full overflow-hidden">
         <Image
           src={imageSrc}
@@ -51,7 +51,7 @@ export const CourseCard = ({ course, index = 0 }: CourseCardProps) => {
           {course.shortDescription}
         </p>
 
-        <Link href={`/cursos/${course.slug}`} className="group">
+        <Link href={`/cursos/${course.slug}`} className="group mt-auto">
           <button className="btn-premium-primary w-full justify-center group-hover:gap-3">
             Ver detalles
             <svg className="w-5 h-5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
