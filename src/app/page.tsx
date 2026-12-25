@@ -15,17 +15,17 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-br from-primary/8 via-transparent to-accent/8" />
 
         <div className="relative container-narrow">
-          <div className="flex flex-col lg:flex-row items-center gap-12">
+          <div className="flex flex-row items-center gap-2 lg:gap-12">
             {/* Фото девушки (Слева) */}
-            <div className="w-full lg:w-1/3 animate-fade-in animate-slide-up -ml-16 lg:ml-0">
-              <img src="/images/anastasia-nobg.png" alt="Anastasia" className="relative z-10 w-full" />
+            <div className="w-[45%] lg:w-1/3 animate-fade-in animate-slide-up -ml-8 lg:ml-0">
+              <img src="/images/anastasia-nobg.png" alt="Anastasia" className="w-full h-auto" />
             </div>
 
             {/* Речевой пузырь (Справа) */}
-            <div className="w-full lg:w-2/3 animate-fade-in animate-slide-up delay-1 -mt-32 sm:-mt-40 ml-16 sm:ml-24 lg:mt-0 lg:ml-0 relative z-20">
-              <div className="relative bg-white/80 p-6 md:p-10 rounded-3xl border border-primary/20 shadow-lg speech-bubble-mobile">
-                <div className="absolute -left-3 top-1/2 -mt-3 w-6 h-6 bg-white/80 border-l border-b border-primary/20 transform rotate-45 lg:hidden" />
-                <p className="text-body-md md:text-body-lg text-foreground font-medium mb-6 text-balance leading-relaxed">
+            <div className="w-[55%] lg:w-2/3 animate-fade-in animate-slide-up delay-1 relative z-20">
+              <div className="relative bg-white/80 p-4 md:p-10 rounded-3xl border border-primary/20 shadow-lg speech-bubble-mobile">
+                <div className="absolute -left-2 top-1/2 -mt-3 w-4 h-4 bg-white/80 border-l border-b border-primary/20 transform rotate-45 lg:hidden" />
+                <p className="text-[10px] sm:text-body-md md:text-body-lg text-foreground font-medium mb-4 md:mb-6 text-balance leading-relaxed">
                   "Hola, soy Anastasiia. Profesora de manicura y pedicura con más de 5 años de experiencia. Desde hace más de un año formo a chicas con mi propia metodología exclusiva."
                 </p>
 
