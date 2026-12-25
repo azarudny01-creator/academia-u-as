@@ -81,7 +81,7 @@ export const courses: Course[] = [
   },
   {
     slug: "fino-y-resistente",
-    title: "Fino y Resistente — Fortalecimiento con gel",
+    title: "Fino y Resistente — Refuerzo con gel",
     price: "390 €",
     duration: "1 día",
     shortDescription: "Técnica de autor sobre fortalecimiento con gel, forma y arquitectura.",
