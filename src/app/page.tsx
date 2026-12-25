@@ -25,7 +25,7 @@ export default function Home() {
             <div className="w-full lg:w-2/3 animate-fade-in animate-slide-up delay-1">
               <div className="relative bg-white/80 p-8 md:p-10 rounded-3xl border border-primary/20 shadow-lg speech-bubble">
                 <p className="text-body-lg text-foreground font-medium mb-6 text-balance leading-relaxed">
-                  "Hola, soy Anastasia. Maestra de manicura y pedicura con más de 5 años de experiencia. Desde hace más de un año formo a chicas con mi propia metodología exclusiva."
+                  "Hola, soy Anastasiia. Profesora de manicura y pedicura con más de 5 años de experiencia. Desde hace más de un año formo a chicas con mi propia metodología exclusiva."
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-center justify-start gap-4">
