@@ -26,6 +26,9 @@ export const metadata: Metadata = {
   description: "Formación personalizada en manicura y pedicura. Cursos individuales con práctica en modelos reales. Soporte post-curso y certificación.",
   keywords: ["manicura", "pedicura", "curso", "formación", "uñas", "nail art", "españa"],
   authors: [{ name: "Creo.Nails" }],
+  icons: {
+    icon: "/images/100.jpg",
+  },
   openGraph: {
     type: "website",
     locale: "es_ES",
